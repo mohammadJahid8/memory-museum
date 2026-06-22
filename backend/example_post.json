@@ -1,0 +1,32 @@
+[
+  {
+    "title": "The Red Umbrella",
+    "status": "found",
+    "category": "Transit",
+    "mood": "Nostalgic",
+    "location": "Platform 4, Central Station",
+    "dateFoundOrLost": "14 July 2025",
+    "story": "I found it leaning against a blue bench after the evening rush. The handle still felt warm, and one torn edge looked like it had survived at least one bad monsoon. I waited two trains in case someone came back for it. Nobody did.",
+    "tags": ["rainy day", "train platform", "monsoon"],
+    "coverImage": "https://res.cloudinary.com/your-cloud/image/upload/v1/lfmm/red_umbrella.jpg",
+    "images": [
+      "https://res.cloudinary.com/your-cloud/image/upload/v1/lfmm/red_umbrella_handle.jpg"
+    ],
+    "authorName": "Maya",
+    "createdAt": "2025-07-14T18:30:00.000Z"
+  },
+  {
+    "title": "The Silver Key",
+    "status": "lost",
+    "category": "Home",
+    "mood": "Mysterious",
+    "location": "Apartment stairwell, third floor",
+    "dateFoundOrLost": "22 July 2025",
+    "story": "I dropped this somewhere between my floor and the lobby. It is small, bright, and polished from years in my pocket. It opens a door that no longer exists, in a house I do not live in anymore. I am not sure why I still want it back.",
+    "tags": ["door", "stairwell", "keepsake"],
+    "coverImage": "https://res.cloudinary.com/your-cloud/image/upload/v1/lfmm/silver_key.jpg",
+    "images": [],
+    "authorName": "Ravi",
+    "createdAt": "2025-07-22T09:10:00.000Z"
+  }
+]
